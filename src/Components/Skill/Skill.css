@@ -1,0 +1,31 @@
+.skills-section {
+  background-color: #fafafa;
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+  padding: 30px 60px;
+  font-family: "Georgia", serif;
+}
+
+.skills-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.skills-title {
+  font-style: italic;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 15px;
+}
+
+.skills-table {
+  width: 100%;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.skills-table td {
+  padding: 6px 10px;
+  width: 30%;
+}

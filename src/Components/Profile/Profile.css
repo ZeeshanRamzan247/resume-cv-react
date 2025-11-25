@@ -1,0 +1,30 @@
+.profile-section {
+  background-color: #fafafa;
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+  padding: 30px 60px;
+  font-family: "Georgia", serif;
+}
+
+.profile-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start; 
+  gap: 15px;
+}
+
+.profile-title {
+  font-style: italic;
+  font-weight: 600;
+  color: #444;
+  width: auto;
+}
+
+.profile-text {
+  color: #555;
+  line-height: 1.6;
+  font-size: 0.95rem;
+  margin: 0 auto; 
+  max-width: 700px;
+  text-align: left;
+}
